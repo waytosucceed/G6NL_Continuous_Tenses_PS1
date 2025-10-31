@@ -1,0 +1,252 @@
+{
+  "heading": "Continuous Tenses",
+  "topics": [
+    {
+      "heading": "Continuous Tenses",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Which tense is used to describe an action that will be in progress at a specific time in the time to come?",
+    "options": [
+      "Present continuous",
+      "Past continuous",
+      "Future continuous",
+      "Simple future"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Fill in the blank:<br> The children _______ (play) in the garden when it started to rain.",
+    "options": [
+      "are playing",
+      "were playing",
+      "will be playing",
+      "played"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Which sentence correctly uses the present continuous tense?",
+    "options": [
+      "I reading a book right now.",
+      "She is cook dinner at the moment.",
+      "They are watching a movie.",
+      "We studying for the exam."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Fill in the blank according to the past continuous tense:<br> The students _______ (work) on their projects all week.",
+    "options": [
+      "are working",
+      "were working",
+      "will be working",
+      "work"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Which sentence correctly uses the future continuous tense?",
+    "options": [
+      "We will travelling to Europe next summer.",
+      "She will be studying at the library tomorrow evening.",
+      "They will cooking dinner when we arrive.",
+      "I will be go to the gym every morning."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "What is the present continuous form of 'The wind blows'?",
+    "options": [
+      "The wind is blowing",
+      "The wind was blowing",
+      "The wind will be blowing",
+      "The wind blew"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Fill in the blank:<br> At this time next month, we _______ (hike) in the mountains.",
+    "options": [
+      "are hiking",
+      "were hiking",
+      "will be hiking",
+      "hike"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which sentence uses present continuous correctly for a changing situation?",
+    "options": [
+      "The population grows rapidly.",
+      "The climate is changing at an alarming rate.",
+      "Sea levels rise every year.",
+      "Technology advances quickly."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "What is the past continuous form of 'They sing'?",
+    "options": [
+      "They are singing",
+      "They were singing",
+      "They will be singing",
+      "They sang"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Fill in the blank:<br> Look! The baby _______ (smile) at us.",
+    "options": [
+      "is smiling",
+      "was smiling",
+      "will be smiling",
+      "smiles"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Which tense is used to describe a later action that will be in progress when another action occurs?",
+    "options": [
+      "Simple past",
+      "Present continuous",
+      "Past continuous",
+      "Future continuous"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "What is the future continuous form of 'I teach'?",
+    "options": [
+      "I am teaching",
+      "I was teaching",
+      "I will be teaching",
+      "I taught"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Fill in the blank:<br> When I arrived at the party, everyone _______ (dance).",
+    "options": [
+      "is dancing",
+      "was dancing",
+      "will be dancing",
+      "dances"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Which sentence uses present continuous correctly for a temporary situation?",
+    "options": [
+      "I live in New York.",
+      "She works as a teacher.",
+      "They are staying with us until their house is ready.",
+      "We go to the beach every summer."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "What is the present continuous form of 'He writes'?",
+    "options": [
+      "He is writing",
+      "He was writing",
+      "He will be writing",
+      "He wrote"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Fill in the blank:<br> This time next week, I _______ (present) my research at the conference.",
+    "options": [
+      "am presenting",
+      "was presenting",
+      "will be presenting",
+      "present"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "Which sentence uses past continuous correctly?",
+    "options": [
+      "She was cook dinner when the phone rang.",
+      "They were played football all afternoon.",
+      "I was reading a book when the power went out.",
+      "We were eat lunch when you called."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "What is the future continuous form of 'She runs'?",
+    "options": [
+      "She will be running",
+      "She was running",
+      "She is running",
+      "She ran"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank:<br> While he _______ (wait) for the train, he met an old friend.",
+    "options": [
+      "is waiting",
+      "was waiting",
+      "will be waiting",
+      "waits"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Fill in the blank according to the present continuous tense: The flowers _______ (grow) quickly in this warm weather.",
+    "options": [
+      "are growing",
+      "were growing",
+      "will be growing",
+      "grow"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word 'accord' mean?",
+    "options": [
+      "A disagreement between people",
+      "Agreement or harmony between people or ideas",
+      "A type of toy"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does 'wrangle' mean?",
+    "options": [
+      "To sleep peacefully",
+      "To argue or fight in a noisy or messy way",
+      "To cook food carefully"
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
